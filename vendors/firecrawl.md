@@ -7,12 +7,12 @@ Scraping & crawling API · [https://firecrawl.dev](https://firecrawl.dev)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [firecrawl-scrape](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) | Scraping APIs & Unblockers | 709 | 85.3K | 70.2 |
-| [firecrawl-crawl](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) | Crawling, Search & Extraction | 709 | 82.2K | 70.1 |
-| [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Scraper Building & SDKs | 198 | 64.4K | 64.6 |
+| [firecrawl-scrape](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) | Scraping APIs & Unblockers | 708 | 85.3K | 70.4 |
+| [firecrawl-crawl](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) | Crawling, Search & Extraction | 708 | 82.2K | 70.3 |
+| [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Scraper Building & SDKs | 198 | 64.4K | 64.4 |
 
-- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 709 · ⬇ 85.3K · 🔑 API key · `JS` · `Markdown`</sub>
-- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 709 · ⬇ 82.2K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
+- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 708 · ⬇ 85.3K · 🔑 API key · `JS` · `Markdown`</sub>
+- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 708 · ⬇ 82.2K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
 - [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 198 (+7 this week) · ⬇ 64.4K · 🔑 API key · `SDK` · `JS`</sub>
 
 <details><summary>Install</summary>
