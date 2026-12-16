@@ -7,9 +7,9 @@ Scraping API & Scrapy · [https://www.zyte.com](https://www.zyte.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [fetcher, parser, scrapy and more](https://github.com/zytelabs/claude-webscraping-skills) | Scraping APIs & Unblockers | 5 | – | 6.9 |
+| [fetcher, parser, scrapy and more](https://github.com/zytelabs/claude-webscraping-skills) | Scraping APIs & Unblockers | 6 | – | 7.5 |
 
-- [**fetcher, parser, scrapy and more**](https://github.com/zytelabs/claude-webscraping-skills) - Fetch HTML through the Zyte API with fallback, generate parsers and selectors with AI, work with Scrapy, and take screenshots.<br><sub>⭐ 5 · 🔑 API key · `Anti-bot` · `JSON` · `SDK`</sub>
+- [**fetcher, parser, scrapy and more**](https://github.com/zytelabs/claude-webscraping-skills) - Fetch HTML through the Zyte API with fallback, generate parsers and selectors with AI, work with Scrapy, and take screenshots.<br><sub>⭐ 6 (+1 this week) · 🔑 API key · `Anti-bot` · `JSON` · `SDK`</sub>
 
 <details><summary>Install</summary>
 
